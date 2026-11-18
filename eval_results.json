@@ -1,0 +1,21 @@
+{
+  "total_rag_cases": 20,
+  "total_routing_cases": 8,
+  "total_abstention_cases": 5,
+  "faiss_only": {
+    "hit_rate_at_1_pct": 70.0,
+    "hit_rate_at_3_pct": 85.0,
+    "hit_rate_at_5_pct": 90.0,
+    "mrr_at_5": 0.787,
+    "avg_latency_ms": 10.5
+  },
+  "hybrid_cross_encoder": {
+    "hit_rate_at_1_pct": 65.0,
+    "hit_rate_at_3_pct": 85.0,
+    "hit_rate_at_5_pct": 90.0,
+    "mrr_at_5": 0.729,
+    "avg_latency_ms": 207.9
+  },
+  "mrr_gain_over_faiss": -0.058,
+  "hit1_gain_over_faiss_pct": -5.0
+}

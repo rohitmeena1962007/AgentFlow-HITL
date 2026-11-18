@@ -1,0 +1,9 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+faiss_index/
+checkpoints.sqlite*
+users.sqlite*
+.pytest_cache/
