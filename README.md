@@ -4,7 +4,7 @@ A production-structured, JWT-authenticated **Agentic Hybrid-RAG, Web-Search & Hu
 
 ## Live Deployment
 
-- **Web App (Streamlit UI):** [[https://agentflow-langgraph.streamlit.app](https://agentflow-hitl-k6z3a9ec4h8xx6xr2jutph.streamlit.app/)](https://agentflow-hitl-k6z3a9ec4h8xx6xr2jutph.streamlit.app/) *(Demo login: `demo` / `agentflow123`)*
+- **Web App (Streamlit UI):** https://agentflow-hitl-k6z3a9ec4h8xx6xr2jutph.streamlit.app/ *(Demo login: `demo` / `agentflow123`)*
 - **API Docs (FastAPI Swagger):** https://agentflow-hitl-api.onrender.com/docs
 - **Health Check:** https://agentflow-hitl-api.onrender.com/health
 - **Demo Account:** `demo` / `agentflow123`
